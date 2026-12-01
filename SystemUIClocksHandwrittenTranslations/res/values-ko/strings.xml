@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="digital_clock_words_name">글자</string>
+    <string name="digital_clock_words_description">다섯 시 십육 분입니다</string>
+</resources>

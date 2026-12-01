@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="security_settings_face_enroll_finish_description_with_bp">이제 얼굴로 기기를 잠금 해제하거나 앱 로그인, 구매 승인 시 본인을 인증할 수 있습니다.</string>
+    <string name="security_settings_face_preference_summary_none">탭하여 얼굴 등록</string>
+    <string name="security_settings_face_enroll_education_message">다음 화면에서 얼굴의 모든 각도를 인식할 수 있도록 고개를 돌리세요.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility">시력이나 머리 움직임이 제한된 사용자용 설정</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_vision">눈을 뜬 상태 필요</string>
+    <string name="security_settings_face_enroll_introduction_info_title">유의 사항</string>
+    <string name="security_settings_face_enroll_introduction_info_glasses">안경이나 렌즈 색이 옅은 선글라스는 착용해도 됩니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_glasses">자녀가 평소에 안경을 쓴다면 설정 중에도 그대로 착용할 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_how_title">작동 방식</string>
+    <string name="security_settings_face_enroll_introduction_control_title">사용자가 직접 관리</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_title">보호자와 자녀가 직접 관리</string>
+    <string name="security_settings_face_enroll_error_generic_dialog_message">"얼굴을 등록하지 못했습니다."</string>
+    <string name="security_settings_face_enroll_finish_title">준비 완료</string>
+    <string name="security_settings_fingerprint_preference_title">지문 잠금 해제</string>
+    <string name="security_settings_work_fingerprint_preference_title">업무용 지문 잠금 해제</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">지문 잠금 해제 설정</string>
+    <string name="security_settings_fingerprint_enroll_consent_introduction_title">지문 잠금 해제 허용</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">지문 잠금 해제는 본인 확인을 위해 고유한 지문 모델을 생성합니다. 설정 과정에서 지문 모델을 만들기 위해 여러 위치에서 지문을 촬영합니다.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">지문 잠금 해제는 본인 확인을 위해 자녀의 고유한 지문 모델을 생성합니다. 설정 과정에서 지문 모델을 만들기 위해 자녀의 지문을 여러 위치에서 촬영합니다.</string>
+    <string name="security_settings_fingerprint_bad_calibration">서비스 센터에 방문하거나 g.co/pixel/fingerprintunlock을 확인하세요.</string>
+    <string name="suggested_fingerprint_lock_settings_title">지문 잠금 해제 사용</string>
+    <string name="fingerprint_unlock_set_unlock_pattern">패턴 • 지문</string>
+    <string name="fingerprint_unlock_set_unlock_pin">PIN • 지문</string>
+    <string name="fingerprint_unlock_set_unlock_password">비밀번호 • 지문</string>
+    <string name="fingerprint_unlock_skip_fingerprint">지문 잠금 해제 없이 계속하기</string>
+    <string name="unlock_disable_frp_warning_content_unknown_fingerprint">"화면 잠금이 없으면 기기 보호 기능이 작동하지 않습니다.
+
+기기에 저장된 지문 이미지와 모델도 삭제됩니다. 앱에서 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="unlock_disable_frp_warning_content_unknown_face_fingerprint">"화면 잠금이 없으면 기기 보호 기능이 작동하지 않습니다.
+
+기기에 저장된 지문 이미지와 모델이 삭제되며, 얼굴 모델도 안전하게 영구 삭제됩니다. 앱에서 얼굴이나 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="personal_context_title">매직 큐</string>
+    <string name="security_settings_face_enroll_education_message_accessibility">다음 화면에서 기기를 눈높이에 맞춰 드세요.</string>
+    <string name="security_settings_face_enroll_introduction_accessibility_expanded">얼굴로 잠금 해제를 사용할 때 기기 정면을 더 정확히 바라봐야 할 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_message">얼굴로 기기를 잠금 해제하거나 앱 로그인, 구매 승인 시 본인 인증을 할 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_consent_message_0">자녀가 얼굴로 기기를 잠금 해제할 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_consent_message">자녀의 얼굴로 기기를 잠금 해제하는 방식은 강력한 패턴이나 PIN보다 보안 수준이 낮을 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_looking">의도하지 않았더라도 기기를 바라보면 잠금이 해제될 수 있습니다. 또한 일란성 쌍둥이처럼 매우 닮은 사람이 잠금을 해제하거나, 다른 사람이 기기를 내 얼굴에 가져다 대도 잠금이 해제될 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_looking">의도하지 않았더라도 기기를 바라보면 잠금이 해제될 수 있습니다. 또한 일란성 쌍둥이처럼 매우 닮은 사람이 잠금을 해제하거나, 다른 사람이 기기를 자녀의 얼굴에 가져다 대도 잠금이 해제될 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_less_secure">자녀의 얼굴로 기기를 잠금 해제하는 방식은 강력한 패턴, PIN 또는 비밀번호보다 보안 수준이 낮을 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_less_secure">얼굴로 기기를 잠금 해제하는 방식은 강력한 패턴, PIN 또는 비밀번호보다 보안 수준이 낮을 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_gaze">눈을 뜨고 있을 때만 기기를 잠금 해제하거나 본인 인증을 하도록 설정할 수 있습니다. 설정에서 언제든지 이 옵션을 켤 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_info_consent_gaze">자녀가 눈을 뜨고 있을 때만 기기를 잠금 해제하거나 본인 인증을 하도록 설정할 수 있습니다. 보호자와 자녀 모두 설정에서 언제든지 이 옵션을 켤 수 있습니다.</string>
+    <string name="security_settings_face_enroll_introduction_how_message">"얼굴로 잠금 해제는 본인 확인을 위해 고유한 얼굴 모델을 생성합니다. 설정 과정에서 얼굴 모델을 만들기 위해 얼굴을 여러 각도에서 촬영합니다.
+
+얼굴로 잠금 해제를 사용할 때마다 촬영된 이미지로 얼굴 모델이 업데이트됩니다. 모델 생성에 사용된 이미지는 저장되지 않으며, 얼굴 모델은 기기에만 안전하게 보관되어 외부로 전송되지 않습니다. 모든 처리는 기기 내에서 안전하게 이루어집니다."</string>
+    <string name="security_settings_face_enroll_introduction_how_consent_message">"얼굴로 잠금 해제는 본인 확인을 위해 자녀의 고유한 얼굴 모델을 생성합니다. 설정 과정에서 얼굴 모델을 만들기 위해 자녀의 얼굴을 여러 각도에서 촬영합니다.
+
+얼굴로 잠금 해제를 사용할 때마다 촬영된 이미지로 얼굴 모델이 업데이트됩니다. 모델 생성에 사용된 이미지는 저장되지 않으며, 얼굴 모델은 기기에만 안전하게 보관되어 외부로 전송되지 않습니다. 모든 처리는 기기 내에서 안전하게 이루어집니다."</string>
+    <string name="security_settings_face_enroll_introduction_control_message">"설정에서 언제든지 얼굴 모델을 삭제하거나 얼굴로 잠금 해제를 끌 수 있습니다. 얼굴 모델은 삭제할 때까지 기기에 저장됩니다.
+
+자세한 내용은 g.co/pixel/faceunlock에서 확인하세요."</string>
+    <string name="security_settings_face_enroll_introduction_control_consent_message">"보호자와 자녀 모두 설정에서 언제든지 얼굴 모델을 삭제하거나 얼굴로 잠금 해제를 끌 수 있습니다. 얼굴 모델은 삭제될 때까지 기기에 저장됩니다.
+
+자세한 내용은 g.co/pixel/faceunlock에서 확인하세요."</string>
+    <string name="security_settings_face_enroll_introduction_message_unlock_disabled">"얼굴로 기기를 잠금 해제하거나 구매를 승인할 수 있습니다.
+
+참고: 이 기기에서는 얼굴로 잠금을 해제할 수 없습니다. 자세한 내용은 조직의 관리자에게 문의하세요."</string>
+    <string name="security_settings_face_enroll_introduction_message_setup">기기 잠금 해제, 구매 승인, 앱 로그인에 얼굴로 잠금 해제를 사용합니다.</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body">"얼굴로 잠금 해제를 다시 설정하려면 현재 얼굴 모델을 삭제하세요.
+
+얼굴 모델은 안전하게 영구 삭제됩니다.
+
+삭제한 후에는 기기를 잠금 해제하거나 앱에서 인증할 때 PIN, 패턴 또는 비밀번호가 필요합니다."</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body_fingerprint">"얼굴로 잠금 해제를 다시 설정하려면 현재 얼굴 모델을 삭제하세요.
+
+얼굴 모델은 안전하게 영구 삭제됩니다.
+
+삭제한 후에는 기기를 잠금 해제하거나 앱에서 인증할 때 지문, PIN, 패턴 또는 비밀번호가 필요합니다."</string>
+    <string name="security_settings_face_settings_require_attention_details">기기를 잠금 해제하려면 눈을 뜨고 있어야 합니다.</string>
+    <string name="security_settings_face_settings_remove_dialog_details">"얼굴 모델은 안전하게 영구 삭제됩니다.
+
+삭제한 후에는 기기를 잠금 해제하거나 앱에서 인증할 때 PIN, 패턴 또는 비밀번호가 필요합니다."</string>
+    <string name="security_settings_face_settings_remove_dialog_details_convenience">"얼굴 모델은 안전하게 영구 삭제됩니다.
+
+삭제한 후에는 기기를 잠금 해제할 때 PIN, 패턴 또는 비밀번호가 필요합니다."</string>
+    <string name="security_settings_face_settings_context_subtitle">얼굴로 기기를 잠금 해제합니다.</string>
+    <string name="security_settings_face_settings_footer">"얼굴로 기기를 잠금 해제하거나 로그인, 구매 승인 시 앱에서 본인 인증을 할 수 있습니다.
+
+유의 사항:
+한 번에 하나의 얼굴만 등록할 수 있습니다. 다른 얼굴을 추가하려면 기존 얼굴을 삭제하세요.
+
+의도하지 않았더라도 기기를 바라보면 잠금이 해제될 수 있습니다.
+
+다른 사람이 기기를 내 얼굴에 가져다 대면 잠금이 해제될 수 있습니다.
+
+일란성 쌍둥이처럼 매우 닮은 사람이 기기 잠금을 해제할 수 있습니다."</string>
+    <string name="security_settings_face_settings_footer_attention_not_supported">"얼굴로 기기를 잠금 해제하거나 로그인, 구매 승인 시 앱에서 본인 인증을 할 수 있습니다.
+
+유의 사항:
+한 번에 하나의 얼굴만 등록할 수 있습니다. 다른 얼굴을 추가하려면 기존 얼굴을 삭제하세요.
+
+의도하지 않았더라도 기기를 바라보면 잠금이 해제될 수 있습니다.
+
+눈을 감고 있어도 다른 사람이 기기를 내 얼굴에 가져다 대면 잠금이 해제될 수 있습니다.
+
+일란성 쌍둥이처럼 매우 닮은 사람이 기기 잠금을 해제할 수 있습니다."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_3">지문 잠금 해제를 사용할 때마다 촬영된 이미지로 지문 모델이 업데이트됩니다. 지문 이미지와 모델은 기기에만 안전하게 보관되어 외부로 전송되지 않습니다. 모든 처리는 기기 내에서 안전하게 이루어집니다.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_3">자녀가 지문 잠금 해제를 사용할 때마다 촬영된 이미지로 지문 모델이 업데이트됩니다. 자녀의 지문 이미지와 모델은 기기에만 안전하게 보관되어 외부로 전송되지 않습니다. 모든 처리는 기기 내에서 안전하게 이루어집니다.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_4">설정에서 언제든지 지문 이미지와 모델을 삭제하거나 지문 잠금 해제를 끌 수 있습니다. 지문 이미지와 모델은 삭제할 때까지 기기에 저장됩니다.</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4">보호자와 자녀 모두 설정에서 언제든지 지문 이미지와 모델을 삭제하거나 지문 잠금 해제를 끌 수 있습니다. 지문 이미지와 모델은 삭제될 때까지 기기에 저장됩니다.</string>
+    <string name="unlock_disable_frp_warning_content_pattern_fingerprint">"기기를 분실하거나 도난당한 경우 패턴으로 기기를 보호합니다.
+
+기기에 저장된 지문 이미지와 모델도 삭제됩니다. 앱에서 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint">"기기를 분실하거나 도난당한 경우 패턴으로 기기를 보호합니다.
+
+기기에 저장된 지문 이미지와 모델이 삭제되며, 얼굴 모델도 안전하게 영구 삭제됩니다. 앱에서 얼굴이나 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="unlock_disable_frp_warning_content_pin_fingerprint">"기기를 분실하거나 도난당한 경우 PIN으로 기기를 보호합니다.
+
+기기에 저장된 지문 이미지와 모델도 삭제됩니다. 앱에서 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint">"기기를 분실하거나 도난당한 경우 PIN으로 기기를 보호합니다.
+
+기기에 저장된 지문 이미지와 모델이 삭제되며, 얼굴 모델도 안전하게 영구 삭제됩니다. 앱에서 얼굴이나 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="unlock_disable_frp_warning_content_password_fingerprint">"기기를 분실하거나 도난당한 경우 비밀번호로 기기를 보호합니다.
+
+기기에 저장된 지문 이미지와 모델도 삭제됩니다. 앱에서 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="unlock_disable_frp_warning_content_password_face_fingerprint">"기기를 분실하거나 도난당한 경우 비밀번호로 기기를 보호합니다.
+
+기기에 저장된 지문 이미지와 모델이 삭제되며, 얼굴 모델도 안전하게 영구 삭제됩니다. 앱에서 얼굴이나 지문으로 인증할 수 없게 됩니다."</string>
+    <string name="fingerprint_unlock_title">지문 잠금 해제로 기기를 잠금 해제할 수 있습니다. 보안을 위해 백업 화면 잠금이 필요합니다.</string>
+    <string name="security_settings_face_enroll_consent_introduction_title">얼굴로 잠금 해제 허용</string>
+    <string name="security_settings_face_enroll_introduction_title">얼굴로 잠금 해제 설정</string>
+    <string name="security_settings_face_preference_title">얼굴로 잠금 해제</string>
+    <string name="security_settings_face_profile_preference_title">업무용 얼굴로 잠금 해제</string>
+    <string name="security_settings_face_enroll_education_title">얼굴로 잠금 해제 설정 방법</string>
+    <string name="security_settings_face_enroll_education_title_accessibility">얼굴로 잠금 해제 설정</string>
+    <string name="security_settings_face_enroll_education_accessibility_dialog_message">얼굴로 잠금 해제의 접근성 설정이 꺼져 있으면 TalkBack 사용 시 일부 설정 단계가 원활하지 않을 수 있습니다.</string>
+    <string name="security_settings_face_enroll_should_re_enroll_title">얼굴로 잠금 해제 성능 개선</string>
+    <string name="security_settings_face_enroll_should_re_enroll_subtitle">얼굴로 잠금 해제 다시 설정</string>
+    <string name="security_settings_face_enroll_must_re_enroll_title">얼굴로 잠금 해제 다시 설정</string>
+    <string name="security_settings_face_enroll_improve_face_alert_title">얼굴로 잠금 해제 설정</string>
+    <string name="security_settings_face_settings_use_face_category">얼굴로 잠금 해제 사용 항목</string>
+    <string name="security_settings_face_settings_preferences_category">얼굴로 잠금 해제 사용 시</string>
+    <string name="security_settings_face_settings_require_confirmation_details">앱에서 얼굴로 잠금 해제를 사용할 때 항상 확인 단계를 거칩니다.</string>
+    <string name="security_settings_face_settings_enroll">얼굴로 잠금 해제 설정</string>
+    <string name="color_mode_option_vibrant_canoe">선명함</string>
+    <string name="color_mode_option_standard_canoe">표준</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">지문 잠금 해제는 기기 잠금 해제나 앱 본인 인증에 사용할수록 성능이 향상됩니다.</string>
+    <string name="security_settings_face_enroll_error_timeout_dialog_title">얼굴로 잠금 해제 설정 시간 초과</string>
+    <string name="security_settings_face_enroll_finish_description_without_bp">"이제 기기를 들어 올리거나 화면을 탭하면 얼굴로 잠금을 해제할 수 있습니다.
+
+얼굴로 잠금 해제는 조명이 충분하고 마스크나 어두운 선글라스를 착용하지 않았을 때 가장 잘 작동합니다."</string>
+    <string name="security_settings_face_enroll_next">다음</string>
+    <string name="security_settings_face_enroll_partial_message">성능을 높이려면 설정에서 언제든 얼굴로 잠금 해제를 다시 설정할 수 있습니다.</string>
+    <string name="security_settings_face_enroll_partial_start_over">처음부터 다시 시작</string>
+    <string name="security_settings_face_enroll_partial_title">얼굴로 잠금 해제 설정 완료</string>
+    <string name="security_settings_face_enroll_timeout_message">"대신 간편 설정을 사용해 보세요. 단, 얼굴로 잠금 해제를 사용할 때 기기 정면을 더 정확히 바라봐야 할 수 있습니다.
+
+성능을 높이려면 나중에 설정에서 얼굴로 잠금 해제를 다시 설정할 수 있습니다."</string>
+    <string name="security_settings_face_enroll_timeout_title">설정을 계속할 수 없음</string>
+    <string name="security_settings_face_enroll_timeout_try_again">다시 시도</string>
+    <string name="security_settings_face_enroll_timeout_use_fast_setup">간편 설정 사용</string>
+    <string name="security_settings_face_enroll_too_hot_exit_setup">설정 종료</string>
+    <string name="security_settings_face_enroll_too_hot_message">기기가 너무 뜨거워 얼굴로 잠금 해제 설정을 완료할 수 없습니다. 기기가 식은 후 다시 시도하세요.</string>
+    <string name="security_settings_face_enroll_too_hot_skip_face_unlock">얼굴로 잠금 해제 건너뛰기</string>
+    <string name="security_settings_face_enroll_too_hot_title">기기가 너무 뜨거움</string>
+</resources>
