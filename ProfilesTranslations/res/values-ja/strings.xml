@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_label">プロファイル信頼プロバイダー</string>
+    <string name="profile_trust_agent_summary">プロファイルからロック画面の保護を一時的に無効にできるようにします。</string>
+    <string name="trust_by_profile">プロファイルで信頼されています。</string>
+</resources>
