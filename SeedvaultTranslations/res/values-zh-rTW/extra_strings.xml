@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="check_error_has_snapshots">找到 %1$d 個備份快照，其中部分已損毀或有錯誤。以下是可還原 (或部分還原) 的備份。</string>
+    <string name="check_error_no_result">詳細檢查結果已遺失。距離上次執行檢查是否已經過很久了？請再試一次。</string>
+    <string name="check_error_no_snapshots">找不到任何備份。請先完成一次備份，再重新檢查。</string>
+    <string name="check_error_only_broken_snapshots">找到 %1$d 個備份快照，但全部皆已損毀。請先完成一次備份，再重新檢查。</string>
+    <string name="check_error_snapshot">這份備份發生部分錯誤，可能僅能還原部分資料。</string>
+    <string name="check_files_error">備份資料已損毀，檔案將無法完整還原。</string>
+    <string name="check_files_text">「%s」包含下列檔案：</string>
+    <string name="check_files_title">此備份中的檔案</string>
+    <string name="check_success_intro">找到 %1$d 個快照，已成功驗證其中 %2$d%% 的資料 (%3$s)：</string>
+    <string name="content_remove">移除</string>
+    <string name="mtrl_button_collapsed_content_description">已收合</string>
+    <string name="mtrl_button_expanded_content_description">已展開</string>
+    <string name="mtrl_button_overflow_icon_content_description">更多選項選單</string>
+    <string name="nav_rail_collapsed_a11y_label">已收合</string>
+    <string name="nav_rail_expanded_a11y_label">已展開</string>
+    <string name="notification_check_action">詳細資料</string>
+    <string name="notification_check_channel_title">檔案備份完整性檢查</string>
+    <string name="notification_check_error_text">輕觸即可查看詳細資料。已檢查 %1$s，平均速度為 %2$s。</string>
+    <string name="notification_check_error_title">發現檔案備份錯誤</string>
+    <string name="notification_check_finished_text">已成功檢查 %1$s，平均速度為 %2$s。</string>
+    <string name="notification_check_finished_title">檔案備份完整性已驗證</string>
+    <string name="notification_check_text">正在取得可用的備份資料。</string>
+    <string name="notification_check_title">正在檢查檔案備份…</string>
+    <string name="notification_restore_complete_dups">有 %1$d 個檔案重複。</string>
+    <string name="notification_restore_complete_errors">有 %1$d 個檔案發生錯誤。</string>
+    <string name="select_files_button_restore">還原所選檔案</string>
+    <string name="select_files_number_of_files">%1$d 個檔案</string>
+    <string name="select_files_title">確認要還原的檔案</string>
+</resources>

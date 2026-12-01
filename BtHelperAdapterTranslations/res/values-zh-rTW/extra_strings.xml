@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="display_id_type_description">系統顯示器 ID（依設定而定，可為內建或外接）。</string>
+    <string name="mtrl_button_collapsed_content_description">已收合</string>
+    <string name="mtrl_button_expanded_content_description">已展開</string>
+    <string name="mtrl_button_overflow_icon_content_description">更多選項選單</string>
+    <string name="nav_rail_collapsed_a11y_label">已收合</string>
+    <string name="nav_rail_expanded_a11y_label">已展開</string>
+</resources>
