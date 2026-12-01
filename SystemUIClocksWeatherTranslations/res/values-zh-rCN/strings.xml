@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="digital_clock_weather_description">带天气的数字时钟</string>
+    <string name="digital_clock_weather_name">天气数字</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="admin_has_ability_to_monitor_device">组织管理员可以监控和管理与此车辆相关的设置、企业访问权限、应用、权限和数据（包括网络活动），以及车辆的位置信息。<xliff:g id="line_break">\n\n</xliff:g>如需了解更多信息（包括组织的隐私政策），请联系组织管理员。</string>
+    <string name="contact_your_admin_for_more_info">如需了解更多信息（包括组织的隐私政策），请联系组织管理员。</string>
+    <string name="managed_device_info">这是受管车辆</string>
+    <string name="contact_your_admin_for_help">联系组织管理员获取帮助</string>
+    <string name="contact_device_provider">如需了解详情，请联系<xliff:g id="it_admin" example="organizations manager">%1$s</xliff:g>。</string>
+    <string name="if_questions_contact_admin">如有疑问，请联系组织管理员</string>
+    <string name="organization_admin">组织管理员</string>
+    <string name="brand_screen_header">此车辆归组织所有</string>
+    <string name="fully_managed_device_provisioning_accept_header">设置受管车辆</string>
+    <string name="fully_managed_device_provisioning_step_1_header">访问组织的应用</string>
+    <string name="fully_managed_device_provisioning_step_2_header">信息娱乐系统数据并非私密</string>
+    <string name="fully_managed_device_provisioning_step_2_subheader">组织管理员可能会查看你在此车辆上的活动和数据。</string>
+    <string name="fully_managed_device_provisioning_permissions_secondary_subheader">组织管理员可为此车辆上的应用设置权限，例如麦克风和位置信息权限。</string>
+    <string name="fully_managed_device_provisioning_progress_label">正在设置受管车辆</string>
+    <string name="fully_managed_device_provisioning_summary">通过此车辆的信息娱乐系统轻松访问工作应用。此车辆并非私人所有，组织管理员可能会查看你的数据和活动。</string>
+    <string name="fully_managed_device_with_permission_control_provisioning_summary">通过此车辆的信息娱乐系统轻松访问工作应用。此车辆并非私人所有，组织管理员可能会查看你的活动和数据，还可为此车辆上的应用设置权限，例如麦克风和位置信息权限。</string>
+    <string name="fully_managed_device_provisioning_return_device_title">取消设置并交还车辆</string>
+    <string name="fully_managed_device_provisioning_return_device_subheader">重置此车辆并交还给组织管理员，或返回上一页继续设置。</string>
+    <string name="fully_managed_device_reset_and_return_button">重置并交还</string>
+    <string name="fully_managed_device_provisioning_privacy_title">隐私提醒</string>
+    <string name="fully_managed_device_provisioning_privacy_body">组织管理员可能会查看你在此车辆上的数据和活动。</string>
+    <string name="fully_managed_device_provisioning_step_2_subheader_title">你的活动和数据</string>
+</resources>

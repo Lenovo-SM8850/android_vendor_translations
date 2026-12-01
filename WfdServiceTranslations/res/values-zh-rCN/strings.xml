@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="channel_name">无线显示服务</string>
+    <string name="notif_text">屏幕镜像已开启</string>
+    <string name="notif_title">无线显示</string>
+</resources>

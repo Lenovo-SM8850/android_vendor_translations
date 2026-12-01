@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="any_boolean_type_description">布尔值。</string>
+    <string name="any_int_type_description">整数值。</string>
+    <string name="any_string_type_description">字符串值。</string>
+    <string name="display_id_type_description">系统屏幕标识符（依配置可为内置或外接屏幕）。</string>
+    <string name="long_press_to_reset">长按重置</string>
+    <string name="mtrl_button_collapsed_content_description">已收起</string>
+    <string name="mtrl_button_expanded_content_description">已展开</string>
+    <string name="mtrl_button_overflow_icon_content_description">更多选项</string>
+    <string name="nav_rail_collapsed_a11y_label">已收起</string>
+    <string name="nav_rail_expanded_a11y_label">已展开</string>
+    <string name="time_of_day_type_description">采用 24 小时制（HH:mm）表示的时间。</string>
+</resources>

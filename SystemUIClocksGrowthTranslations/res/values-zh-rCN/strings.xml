@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="digital_clock_growth_description">镂空风格数字时钟</string>
+    <string name="digital_clock_growth_name">镂空数字</string>
+</resources>

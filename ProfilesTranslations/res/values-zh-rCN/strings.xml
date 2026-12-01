@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_label">情景模式信任提供程序</string>
+    <string name="profile_trust_agent_summary">允许情景模式暂时停用锁屏保护</string>
+    <string name="trust_by_profile">情景模式已信任</string>
+</resources>
