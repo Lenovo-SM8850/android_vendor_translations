@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_label">Служба доверия профилей</string>
+    <string name="profile_trust_agent_summary">Позволяет профилям временно отключать защиту экрана блокировки</string>
+    <string name="trust_by_profile">Доверие по профилю</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="browse_header">Изображения заголовка</string>
+    <string name="custom_header_image_notice">Изображение заголовка установлено</string>
+    <string name="browse_walls">Обои</string>
+    <string name="omni_walls">WaterSlides</string>
+    <string name="wallpaper_type_dialog_title">Установить обои</string>
+    <string name="wallpaper_type_both">Главный и заблокированный экраны</string>
+    <string name="wallpaper_type_system">Главный экран</string>
+    <string name="wallpaper_type_lock">Заблокированный экран</string>
+    <string name="header_creator_label">"Автор: "</string>
+    <string name="no_crop_activity_dialog_text">Для установки обоев требуется приложение Omni Gallery</string>
+    <string name="no_crop_activity_dialog_title">Галерея не найдена</string>
+    <string name="scrolling_wall_dialog_text">Обрезать обои до размера экрана?</string>
+    <string name="scrolling_wall_dialog_title">Обрезать обои</string>
+    <string name="scrolling_wall_yes">Нет</string>
+    <string name="scrolling_wall_no">Да</string>
+    <string name="wallpaper_location_local">Локальные</string>
+    <string name="wallpaper_location_remote">Онлайн</string>
+    <string name="download_wallpaper_notice">Загрузка обоев</string>
+    <string name="download_wallpaper_failed_notice">Не удалось загрузить обои</string>
+    <string name="no_network_message">Нет подключения к сети</string>
+    <string name="download_wallpaper_list_failed_notice">Не удалось загрузить каталог обоев</string>
+    <string name="wallpaper_default_name">Обои</string>
+    <string name="browse_theme_walls">Тематические обои</string>
+    <string name="browse_theme_header">Тематические изображения заголовка</string>
+    <string name="pick_header">Выбор изображений заголовка</string>
+    <string name="sort_by_creator_menu">Сортировать по автору</string>
+    <string name="sort_by_tag_menu">Сортировать по тегу</string>
+    <string name="sort_by_default_menu">Сортировать по названию</string>
+    <string name="download_header_notice">Загрузка изображения заголовка</string>
+    <string name="download_header_failed_notice">Не удалось загрузить изображение заголовка</string>
+    <string name="header_location_local">Локальные</string>
+    <string name="header_location_online">Онлайн</string>
+</resources>

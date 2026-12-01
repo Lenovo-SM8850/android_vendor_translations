@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="set_wallpaper_button_text">Установить обои</string>
+    <string name="static_wallpaper_presentation_mode_message">Текущие обои</string>
+    <string name="wallpaper_destination_both">Главный и заблокированный экраны</string>
+    <string name="set_wallpaper_both_destination">Главный и заблокированный экраны</string>
+    <string name="permission_needed_explanation">Чтобы показать здесь текущие обои, приложению «<xliff:g example="Wallpapers" id="app_name">%1$s</xliff:g>» требуется доступ к памяти устройства.</string>
+    <string name="permission_needed_explanation_go_to_settings">Чтобы показать здесь текущие обои, приложению «Обои» требуется доступ к памяти устройства.\n\nЧтобы изменить эту настройку, откройте раздел разрешений в сведениях о приложении «Обои».</string>
+    <string name="start_rotation_dialog_body_live_wallpaper_needed">Обои будут автоматически меняться каждый день. Чтобы завершить настройку, нажмите &lt;strong&gt;Установить обои&lt;/strong&gt; на следующем экране.</string>
+    <string name="start_rotation_error_message">Не удалось скачать обои. Проверьте подключение к сети и повторите попытку.</string>
+    <string name="wallpaper_disabled_message">Установка обоев на этом устройстве отключена</string>
+    <string name="wallpaper_set_successfully_message">Обои установлены.</string>
+    <string name="wallpapers_unavailable_offline_message">Для просмотра обоев требуется подключение к интернету. Подключитесь и повторите попытку.</string>
+    <string name="currently_set_home_wallpaper_thumbnail">Миниатюра текущих обоев главного экрана</string>
+    <string name="currently_set_lock_wallpaper_thumbnail">Миниатюра текущих обоев заблокированного экрана</string>
+    <string name="currently_set_wallpaper_thumbnail">Миниатюра текущих обоев</string>
+    <string name="wallpaper_thumbnail">Миниатюра обоев</string>
+    <string name="explore_home_screen">Подробнее об обоях главного экрана</string>
+    <string name="explore_lock_screen">Подробнее об обоях заблокированного экрана</string>
+    <string name="preview_screen_description">Экран предпросмотра обоев</string>
+    <string name="preview_screen_description_editable">Экран предпросмотра обоев %1$s. Перемещайте и масштабируйте двумя пальцами.</string>
+    <string name="preview_screen_description_non_editable">Экран предпросмотра обоев %1$s</string>
+    <string name="refresh_daily_wallpaper_failed_message">Не удалось обновить обои. Проверьте подключение к сети и повторите попытку.</string>
+    <string name="on_device_wallpapers_category_title">Сохранённые на устройстве</string>
+    <string name="my_photos_generic_wallpaper_title">Моё фото</string>
+    <string name="app_not_found">Приложение не установлено.</string>
+    <string name="center_wallpaper_position">По центру</string>
+    <string name="preview">Предпросмотр</string>
+    <string name="wallpaper_preview_card_content_description">Предпросмотр обоев</string>
+    <string name="wallpaper_preview_card_content_description_editable">%1$s: предпросмотр обоев (%2$s). Нажмите дважды, чтобы изменить фото.</string>
+    <string name="wallpaper_preview_card_content_description_non_editable">%1$s: предпросмотр обоев (%2$s)</string>
+    <string name="lock_wallpaper_preview_card_content_description">Предпросмотр обоев заблокированного экрана</string>
+    <string name="home_wallpaper_preview_card_content_description">Предпросмотр обоев главного экрана</string>
+    <string name="wallpaper_preview_error">Не удалось показать предпросмотр обоев.</string>
+    <string name="hide_ui_preview_text">Скрыть интерфейс</string>
+    <string name="hint_hide_ui_preview">Интерфейс скрыт в предпросмотре. Нажмите дважды, чтобы показать.</string>
+    <string name="show_ui_preview_text">Показать интерфейс</string>
+    <string name="hide_preview_controls_content_description">Элементы управления показаны. Нажмите дважды, чтобы скрыть.</string>
+    <string name="show_preview_controls_content_description">Элементы управления скрыты. Нажмите дважды, чтобы показать.</string>
+    <string name="hint_show_ui_preview">Интерфейс показан в предпросмотре. Нажмите дважды, чтобы скрыть.</string>
+    <string name="lockscreen_wallpaper_preview_card_content_description" msgid="8575577284424318765">Предпросмотр обоев заблокированного экрана</string>
+    <string name="open_my_photos">Открыть «Мои фото»</string>
+    <string name="small_preview_tooltip">Нажмите, чтобы изменить фото</string>
+    <string name="discard_changes_dialog_message">Отменить изменения?</string>
+</resources>
